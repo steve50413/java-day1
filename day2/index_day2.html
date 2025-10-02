@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+
+    
+    <form action="#" method="get">
+        <p>
+            <label for="">
+                帳號:
+                <input type="text" name="input_text"  placeholder="請輸入帳號" required>
+            </label>
+        </p>
+        <p>  
+            <label for="">
+                密碼:  
+                <input type="password" id="password" name="password" required minlength="2" maxlength="5">
+            </label>
+        </p>
+        <p>   
+            <label for="">
+                電話: 
+                <input type="tel" id="tel" name="tel" >
+            </label>
+        </p>
+        <p>   
+            <label for="">
+                數字:
+                <input type="number" id="number" name="number" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                email:  
+                <input type="email" id="email" name="email" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                超連結:
+                <input type="url" id="url" name="url" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                挑日子:
+                <input type="date"  name="date" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                鬧鈴:
+                <input type="time"  name="time" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                橙色器:
+                <input type="color"  name="color" >
+            </label>
+        </p>
+        <p> 
+            <label for="">
+                range:
+                <input type="range"  name="range" step="10" min="10"  max="100">
+            </label>
+        </p>
+        <p> 
+            <label for=" file">
+                file:
+                <input type="file" id="file"  name="file" >
+            </label>
+        </p>
+        <p> 複選框
+            <label for="check_id1">
+                <input type="checkbox" name="checkbox_1"  value="check_1" id="check_id1"  checked>選項一
+            </label>
+
+             <label for="check_id2">
+                <input type="checkbox" name="checkbox_1"  value="check_2" id="check_id2" >選項二
+            </label>
+
+            <label for="check_id3">
+                <input type="checkbox" name="checkbox_1"  value="check_3" id="check_id3" >選項三
+            </label>
+        </p>
+        <p>單選
+            <label for="">
+                <input type="radio" name="gender" value="radio_1"  checked>選項1
+            </label>
+            <label for="">
+                <input type="radio" name="gender" value="radio_2"  >選項2
+            </label>
+            <label for="">
+                <input type="radio" name="gender" value="radio_3"  >選項3
+            </label>
+        </p>
+        <p>
+            下拉選單
+            <select name="select_form" id="">
+                <option value="s1">下拉一</option>
+                <option value="s2">下拉二</option>
+                <option value="s3">下拉三</option>
+                <option value="s4" selected>下拉四</option>
+            </select>
+        </p>
+
+        <p>
+            search:
+            <input type="search">
+        </p>
+        <p> 回饋欄
+            <textarea name="" id=""></textarea>
+        </p>
+            <input type="submit" value="送出">            
+            <input type="reset" value="清空">
+            <input type="button" value="按鈕">
+            <button>我是button </button>
+
+    </form>
+
+   
+
+
+
+    <!-- mdn article  -->
+    <!-- 頁首標籤  -->
+    <!-- <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="">link1</a>
+                </li>
+                <li>
+                    <a href="">link2</a>
+                </li>
+            </ul>
+        </nav>
+    </header> -->
+
+    <!-- 頁尾標籤 -->
+    <!-- <footer>
+        <nav>
+
+        </nav>
+    </footer> -->
+    <!-- 主要內容 -->
+    <!-- <main>  </main> -->
+    <!-- 側邊攔，熱銷榜，排行榜，會重複的資訊、同時可以展示賣家的其他商品 就放在aside
+        文章列表列 標題五篇文章 不太算是main ， -->
+
+    <!-- <aside>  </aside> -->
+    <!-- 文章 可以在頁面獨立的存在，這個東西可以直接看得懂就可以用article，如評論之類的 -->
+    <!-- <article>  </article> -->
+
+    <!-- 節  文章中的一段，消失前後文就看不懂的事情，內容完整性不高，
+     可以與article互相遷套 ，section 包article 類似搜尋音樂的屬性，一首歌是由爵士樂來演奏，爵士樂就是section-->
+
+    <!-- <section></section> -->
+
+    <!-- 不會影響 -->
+    <!-- figure補充說明 -->
+    <!-- <figure>
+        <img src="" alt=""> -->
+        <!-- figcaption 針對補充說明的補充說明 -->
+        <!-- <figcaption>figure的內容的顯示</figcaption>
+    </figure> -->
+
+
+    <!-- 空標籤 -->
+    <!-- <div>塊狀元素</div>
+    <span>段狀元素</span> -->
+
+
+
+    <!-- 超連結標籤-->
+     <a href="https://www.google.com">google</a>
+     <br>
+     <!-- 圖片超連結 -->
+     <a href="https://www.shopee.tw">
+        <img width="300" src="../day1/img/image02.png" alt="蝦皮">
+     </a>
+     <br>
+     <!-- 內部超連結 -->
+     <a href="/day1/index.html">back to the future</a>
+
+     <!-- 連到section -->
+      <a href="#h1n1">到達h1</a>
+
+     <!-- 內部連結的section-->
+      <a href="../day1/index.html#welcome">day1 圖片</a>
+
+      <a href="tel:09555555">打電話</a>
+      <a href="mailto:steve0000@gmail.com">email</a>
+      <a href="sns:095555555"> 簡訊</a>
+
+      <a href="https://www.google.com" target="_blank">新分頁</a>
+
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+
+
+
+    <h1 id="h1n1">hello</h1>     
+     <a href="#">back to top</a>
+     <br>
+     <a href="">刷新</a>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p id="50k">內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+    <p>內文</p>
+
+
+
+    <!-- 表格標籤 -->
+<table border="1">
+    <caption>表格標題</caption>
+    <thead>
+        <tr>
+            <th scope="row">星期</th>
+            <th scope="col">星期一</th>
+            <th scope="col">星期二</th >
+            <th scope="col">星期三</th >
+            <th scope="col">星期四</th >
+            <th scope="col">星期五</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="row">上午</th>
+            <td colspan="2">跑步</td>
+            <td>睡覺</td>
+            <td>睡覺</td>
+            <td>睡覺</td>
+            
+        </tr>
+        <tr>
+            <th scope="row" >下午</th>
+            <td>工作 八小時</td>
+            <td>工作 八小時</td>
+            <td rowspan="2" colspan="2">工作 八小時</td>
+            <td rowspan="2">工作 八小時</td>
+        </tr>
+        <tr>
+            <th scope="row" >晚上</th>
+            <td>吃飯</td>
+            <td>吃飯</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="6" >2025/09/02</td>
+        </tr>
+    </tfoot>
+
+</table>
+
+<table border="1">
+    <tr>
+            <th scope="row">上午</th>
+            <td colspan="2">跑步</td>
+            <td>睡覺</td>
+            <td>睡覺</td>
+            <td>睡覺</td>
+            
+        </tr>
+        <tr>
+            <th scope="row" >下午</th>
+            <td>工作 八小時</td>
+            <td>工作 八小時</td>
+            <td rowspan="2" colspan="2">工作 八小時</td>
+            <td rowspan="2">工作 八小時</td>
+        </tr>
+        <tr>
+            <th scope="row" >晚上</th>
+            <td>吃飯</td>
+            <td>吃飯</td>
+        </tr>
+</table>
+
+
+
+</body>
+</html>
