@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/index.CSs">
+</head>
+<body>
+    <!-- 清單標籤 -->
+     <ol>
+        <li>item1</li>
+        <li>item2</li>
+        <li>item3</li>
+     </ol>
+
+     <ul type="none">
+        <li>item1</li>
+        <li>item2</li>
+        <li>item3</li>
+    </ul>
+    
+    <!-- ul>li*3^ol>li*2  ^這個類似回到上一層  >子階層位置  *乘於-->
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <ol>
+        <li></li>
+        <li></li>
+    </ol>
+    
+    <!-- (ul>li*3)+(ol>li*2)  -->
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <ol>
+        <li></li>
+        <li></li>
+    </ol>
+    
+    <!--emmemt ol>li{內文}*3 -->
+    <ol>
+        <li>內文</li>
+        <li>內文</li>
+        <li>內文</li>
+    </ol>
+
+    <!-- ul*3>li{item}*3 -->
+    <ul>
+        <li>item</li>
+        <li>item</li>
+        <li>item</li>
+    </ul>
+    <ul>
+        <li>item</li>
+        <li>item</li>
+        <li>item</li>
+    </ul>
+    <ul>
+        <li>item</li>
+        <li>item</li>
+        <li>item</li>
+    </ul>
+
+    
+
+
+
+
+    <h1>h1</h1>
+    <h2>h2</h2>
+    <h3>h3</h3>
+    <h4>h4</h4>
+    <h5>h5</h5>
+    <h6>h6</h6>
+
+
+
+
+    <p class="ccd">
+        <strong>Lorem ipsum dolor sit amet consectetur, </strong>
+        <b>adipisicing elit. Commodi, deleniti!</b>
+        <em>Lorem ipsum dolor sit amet consectetur.</em>
+        <i>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</i>
+
+
+        <!-- 換行標籤 -->
+        <br>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet assumenda debitis mollitia, error, voluptas eos neque 
+        corporis maxime ab tempora impedit dignissimos nam quasi, aliquam eius vitae laborum quod. Voluptas.
+
+
+
+    </p>
+
+
+    <!-- 引用標籤 -->
+     <blockquote cite="https://www.google.com/">
+        引用的文章內容
+     </blockquote>
+     <q cite="">引用的句子</q>
+
+     <!-- 影片標籤 -->
+    <video width="200px" src="https://www.pexels.com/zh-tw/download/video/20508227/" 
+    controls  muted loop  poster="https://images.pexels.com/photos/33419928/pexels-photo-33419928.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"></video>
+
+    <!-- 圖片標籤 -->
+     <!-- 絕對路徑 -->
+     <img width="200px" height="150px" src="https://images.pexels.com/photos/33419928/pexels-photo-33419928.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="風景">
+     <br>
+     <!-- 相對路徑 -->
+      <!-- 同層 -->
+     <img  id="welcome" width="300px" height="400px" src="./image01.jpg" alt="教堂">
+     <br>
+     <!-- 下一層 -->
+     <img width="300px" height="300px" src="./img/image02.png" alt="風景">
+     <br>
+     <!-- 上一層 -->
+     <img width="300px" height="300px" src="../image03.jpg" alt="梯田">
+
+     <br>
+     <!-- 快速輸入 二次解法 p{lorem5}  解完p後 進入到p 內文再按tab 新emmet的用法-->
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <br>
+     
+    <!-- img[alt="替代字"] 解開就會快速設定 -->
+    <img src="" alt="替代字">
+     <br>
+
+     <!-- h1{標題}+p{內文} -->
+     <h1>標題</h1>
+     <p>內文</p>
+     <br>
+     
+     <!-- h1{標題}+img[alt="替代字"]+p{內文} -->
+     <h1>標題</h1>
+     <img src="" alt="替代字">
+     <p>內文</p>
+
+     <a href="www.google.com"></a><img src="" alt="替代">
+
+     <!-- h1{標題}+p{內文}*3 -->
+     <h1>標題</h1>
+     <p>內文</p>
+     <p>內文</p>
+     <p>內文</p>
+
+
+     <!-- 多圖顯示  重要的 如果未符合source條件，就呈現基本的第二張圖-->
+      <!-- 以html來說，前面的比較重要 -->
+      <br>
+      <!-- <picture>
+          <source srcset="image01.jpg" media="(min-width:800px)">
+          <source srcset="../image03.jpg" media="(min-width:600px)">
+        <img src="./img/image02.png" alt="圖片不見" width="200px">
+      </picture> -->
+      <!-- <picture>
+          <source srcset="image01.jpg" media="(min-width:800px)">
+          <source srcset="../image03.jpg" media="(max-width:600px)">
+        <img src="./img/image02.png" alt="圖片不見" width="200px">
+      </picture> -->
+      <picture>
+          <source srcset="image01.jpg" media="(min-width:300px) and (max-width:900px)">
+          <!-- <source srcset="image01.jpg" media="(min-width:800px)">
+          <source srcset="../image03.jpg" media="(max-width:600px)"> -->
+        <img src="./img/image02.png" alt="圖片不見" width="200px">
+      </picture>
+
+      <!-- 影片標籤 -->
+       <br>
+       <video width="500px" controls autoplay muted loop>
+        <source media="(min-width: 500px)" src="https://videos.pexels.com/video-files/29557125/12722944_2560_1440_24fps.mp4">
+        <source src="https://videos.pexels.com/video-files/28478483/12393380_2560_1440_60fps.mp4">
+       </video>
+
+</body>
+</html>
